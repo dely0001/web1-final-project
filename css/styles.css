@@ -192,7 +192,7 @@ section.services {
     background-color: white;
     grid-template-columns: repeat(2, 1fr);
     gap: 10px;
-    margin: 10px;
+    margin: 35px;
 }
 
 section.services h2{
@@ -276,6 +276,18 @@ section.services article.print button {
 
 section.vision {
     /* background image added */
+    background-image: url('../images/vision.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: white;
+    padding-top: 35px;
+    padding-bottom: 35px;
+
+}
+
+section.vision button {
+    border: 2px solid #c78c06;
 }
 
 section.team {
