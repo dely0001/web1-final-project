@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Final Project </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body> 
     <div class="wrapper">
@@ -24,11 +28,11 @@
             <section class="banner">
             <!-- image will be added to background with css -->
             <!-- block article that will overlap the image. must have a h1, p, and a button -->
-                <article>
                     <h1>Welcome to Three Star Media</h1>
+                <div>
                     <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet saepe adipisci laudantium praesentium dignissimos. Alias omnis voluptatum ipsa veritatis labore est assumenda ab, ad, sequi sapiente laudantium fuga quam suscipit?</p>
                     <button>connect with us</button>
-                </article>
+                </div>
             </section>
         </header>
         <main>
@@ -36,14 +40,14 @@
              <section class="about">
                 <!-- seprate section to allow for breathing room on sides of content inside while still maintaining the background colour change -->
                 <!-- section has img with an article inside will be an h2 and 2 ps -->
-                <section>
+                <div>
                     <img src="images/about-us.jpg" alt="ping pong table in office space">
-                    <article>
+                    <div>
                         <h2>About Us</h2>
                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti enim officia veniam, dolorem magnam omnis cum optio maiores cumque nam obcaecati aliquam, nulla sapiente. Odio aut voluptatem deleniti nobis dolores.</p>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ex, rerum nam! Nisi dicta incidunt veritatis dolor corporis nostrum culpa placeat illum molestias tempora consectetur, maxime, iste dolore ducimus dolorum. Asperiores.</p>
-                    </article>
-                </section>
+                    </div>
+                </div>
              </section>
 
              <section class="services">
@@ -88,61 +92,59 @@
              <section class="vision">
                 <!-- background image will be added with css. -->
                 <!-- an article inside the section with a h3, p, and a button -->
-                <article>
+                <div>
                     <h3>Our Vision</h3>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea amet accusantium possimus fugit numquam ut eius veniam, officiis fugiat reiciendis odio voluptatum saepe! Fugiat corporis dolores molestias dolor recusandae ab!</p>
                     <button>Learn More</button>
-                </article>
+                </div>
              </section>
 
              <section class="team">
                 <!-- h2 with 2 sections each with an image and an article. inside the article there is an h3, h4, and a p -->
                 <h2>Our Team</h2>
-                <section class="john">
+                <article class="john">
                     <img src="images/john.jpg" alt="John Doe">
-                    <article>
+                    <div>
                         <h3>John Doe</h3>
                         <h4>CEO and Co-owner</h4>
                         <hr>
                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex consectetur laudantium explicabo natus nobis molestiae distinctio ab quis. Saepe necessitatibus inventore sequi est corrupti numquam assumenda repellendus veritatis commodi nisi.</p>
-                    </article>
-                </section>
+                    </div>
+                </articla>
 
-                <section class="bob">
+                <article class="bob">
                     <img src="images/bob.jpg" alt="Bob Rite">
-                    <article>
+                    <div>
                         <h3>Bob Rite</h3>
                         <h4>CFO and Co-owner</h4>
                         <hr>
                         <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laboriosam atque in minus ipsam distinctio nobis reiciendis fugiat ullam dolorem non dolor tenetur, veniam beatae vitae sint eos ab porro iste.</p>
-                    </article>
-                </section>
+                    </div>
+                </article>
              </section>
 
              <section class="contact">
                 <!-- h2 followed by 3 sections each classified for their indivdual needs -->
                 <h2>Contact Us</h2>
-                <section>
+               
                     <!-- form with an h3 text space for name, space for email, space for message and a button to send -->
-                    <form action="method">
-                        <h3>Send us a message</h3>
+                <form action="method">
+                    <h3>Send us a message</h3>
                         
-                            <label for="fname">Your Name</label>
-                            <input type="text" id="fname" name="fullname">
-                            <br>
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="Email">
-                            <br>
-                            <label for="mess">Message</label>
-                            <textarea id="mess" name="message"></textarea>
-                            <br>
-                        <button>Send</button>
-                    </form>
-                </section>
+                    <label for="fname">Your Name</label>
+                    <input type="text" id="fname" name="fullname">
+                    <br>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="Email">
+                    <br>
+                    <label for="mess">Message</label>
+                    <textarea id="mess" name="message"></textarea>
+                    <br>
+                    <button>Send</button>
+                </form>
                     
-                <section>
                     <!-- table with days and hours -->
-                    <table>
+                <table>
                         <tr>
                             <th>Days</th>
                             <th>Hours</th>
@@ -155,11 +157,11 @@
                             <td>Saturday - Sunday</td>
                             <td> Closed </td>
                         </tr>
-                    </table>
-                </section>
+                </table>
                     
                 <section>
                     <!-- h3 with maps location embedded -->
+                     <h3>Location</h3>
                      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2803.9936326188968!2d-75.7592082!3d45.3489408!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e0!3m2!1sen!2sca!4v1796057465470!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                 </section>
 
