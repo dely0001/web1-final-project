@@ -104,6 +104,7 @@ nav {
 }
 
 nav img {
+    /* make logo proper size for corner */
     max-width: 100px;
     background-color: #c78c06;
 }
@@ -139,12 +140,12 @@ section.banner {
 }
 
 section.banner div.block {
-    /* add black background with low opacity. */
+    /* add black background with low opacity. and proper format on screen  */
     background-color: #222222cc;
     padding-top: 50px;
     padding-bottom: 10px;
-    padding-left: 10px;
-    padding-right: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
     
 }
 
@@ -159,10 +160,24 @@ section.banner button {
 
 section.about {
     /* background colour */
+    background-color: #ffe6ac;
+    padding: 15px;
+}
+
+section.about img {
+    /* resizing image to allow for the proper formatting */
+    width: 95vw;
 }
 
 section.about div {
     /* flex used to place image on top and text underneath*/
+    margin-bottom: 25px;
+}
+
+section.about div h2{
+    /* flex used to place image on top and text underneath*/
+    margin-top: 25px;
+    margin-bottom: 25px;
 }
 
 section.services {
