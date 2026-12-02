@@ -60,6 +60,8 @@ table {
 h1 {
     font-size: 4rem;
     font-weight: bold;
+    color: white;
+    line-height: 6rem;
 }
 
 h2 {
@@ -72,11 +74,16 @@ h3 {
     font-weight: bold;
 }
 
+p {
+    line-height: 1.5rem;
+}
+
 button {
     background-color: #222;
-    padding: 35px;
+    padding: 30px;
     color: white;
     font-size: 1.25rem;
+    border: none;
     /* add triangle to the buttons as well */
 }
 
@@ -92,6 +99,8 @@ nav {
     justify-content: space-between;
     background-color: #222;
     padding: 10px;
+    /* background-image: url('../images/65595.png'); */
+    
 }
 
 nav img {
@@ -115,22 +124,44 @@ nav input {
     padding: 10px;
     font-size: 1rem;
     margin-right: 50px;
-    /* background-image: url('images/65595.png'); */
 }
 
 section.banner {
     /* add image as background */
+    background-color: #c78c06;
+    background-image: url('../images/main-banner.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    color: white;
 }
 
-section.banner  {
+section.banner div.block {
     /* add black background with low opacity. */
+    background-color: #222222cc;
+    padding-top: 50px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    
 }
 
-section.about div {
+section.banner h1, p {
+    margin-bottom: 10px;
+}
+
+section.banner button {
+    background-color: #c78c06;
+    color: #222;
+}
+
+section.about {
     /* background colour */
 }
 
-section.about  {
+section.about div {
     /* flex used to place image on top and text underneath*/
 }
 
