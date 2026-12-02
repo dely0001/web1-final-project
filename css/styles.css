@@ -55,7 +55,6 @@ table {
 /* headings all bolded while paragraphs remain the same */
 .wrapper {
     font-family: "Open Sans", sans-serif; 
-
 }
 
 h1 {
@@ -75,7 +74,12 @@ h3 {
 
 button {
     background-color: #222;
+    padding: 35px;
+    color: white;
+    font-size: 1.25rem;
+    /* add triangle to the buttons as well */
 }
+
 
 /* **************************
         independant sections 
@@ -83,6 +87,7 @@ button {
 
 nav {
     /* make the nav a column with the logo in the top left corner and seach spanning across the base. */
+    
 }
 
 section.banner {
