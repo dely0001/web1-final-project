@@ -87,7 +87,35 @@ button {
 
 nav {
     /* make the nav a column with the logo in the top left corner and seach spanning across the base. */
-    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #222;
+    padding: 10px;
+}
+
+nav img {
+    max-width: 100px;
+    background-color: #c78c06;
+}
+
+nav ul {
+    flex-grow: 1;
+    padding-top: 20px;
+    background-color: #222;
+    text-align: center;
+    color: #c78c06;
+}
+
+nav ul li {
+    margin-bottom: 30px;
+}
+
+nav input {
+    padding: 10px;
+    font-size: 1rem;
+    margin-right: 50px;
+    /* background-image: url('images/65595.png'); */
 }
 
 section.banner {
