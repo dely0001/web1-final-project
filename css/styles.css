@@ -67,15 +67,25 @@ h1 {
 h2 {
     font-size: 3rem;
     font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    padding-left: 10px;
+    padding-right: 10px;
 }
 
 h3 {
     font-size: 2rem;
     font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    padding-left: 10px;
+    padding-right: 10px;
 }
 
 p {
     line-height: 1.5rem;
+    padding-left: 10px;
+    padding-right: 10px;
 }
 
 button {
@@ -84,6 +94,7 @@ button {
     color: white;
     font-size: 1.25rem;
     border: none;
+    margin: 10px
     /* add triangle to the buttons as well */
 }
 
@@ -125,6 +136,7 @@ nav input {
     padding: 10px;
     font-size: 1rem;
     margin-right: 50px;
+    flex-grow: 1;
 }
 
 section.banner {
@@ -174,18 +186,92 @@ section.about div {
     margin-bottom: 25px;
 }
 
-section.about div h2{
-    /* flex used to place image on top and text underneath*/
-    margin-top: 25px;
-    margin-bottom: 25px;
-}
-
 section.services {
     /* use grid and flex to place the articles in their proper locations to make going from mobile to desktop easier */
+    display: grid;
+    background-color: white;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: 10px;
 }
 
-section.services article {
-    /* image on top h3 undearneath followed by p and button located in bottom corner */
+section.services h2{
+    /* make h2 span the entire width of screen*/
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 1;
+}
+
+/* image on top h3 undearneath followed by p and button located in bottom corner */
+section.services article.digital {
+    background-color: #ffe6ac;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+section.services article.digital button {
+    align-self: flex-start;
+}
+
+section.services article.marketing {
+    background-color: #ffe6ac;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 3;
+    display: flex;
+    flex-direction: column;
+}
+
+section.services article.marketing button {
+    align-self: flex-start;
+}
+
+section.services article.video {
+    background-color: #ffe6ac;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 4;
+    display: flex;
+    flex-direction: column;
+}
+
+section.services article.video button {
+    align-self: flex-start;
+}
+
+section.services article.web {
+    background-color: #ffe6ac;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 5;
+    grid-row-end: 5;
+    display: flex;
+    flex-direction: column;
+}
+
+section.services article.web button {
+    align-self: flex-start;
+}
+
+section.services article.print {
+    background-color: #ffe6ac;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 6;
+    grid-row-end: 6;
+    display: flex;
+    flex-direction: column;
+}
+
+section.services article.print button {
+    align-self: flex-start;
 }
 
 section.vision {
