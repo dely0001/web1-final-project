@@ -214,7 +214,7 @@ section.services article.digital {
     flex-direction: column;
 }
 
-section.services article.digital button {
+section.services button {
     align-self: flex-start;
 }
 
@@ -228,10 +228,6 @@ section.services article.marketing {
     flex-direction: column;
 }
 
-section.services article.marketing button {
-    align-self: flex-start;
-}
-
 section.services article.video {
     background-color: #ffe6ac;
     grid-column-start: 1;
@@ -240,10 +236,6 @@ section.services article.video {
     grid-row-end: 4;
     display: flex;
     flex-direction: column;
-}
-
-section.services article.video button {
-    align-self: flex-start;
 }
 
 section.services article.web {
@@ -256,10 +248,6 @@ section.services article.web {
     flex-direction: column;
 }
 
-section.services article.web button {
-    align-self: flex-start;
-}
-
 section.services article.print {
     background-color: #ffe6ac;
     grid-column-start: 1;
@@ -268,10 +256,6 @@ section.services article.print {
     grid-row-end: 6;
     display: flex;
     flex-direction: column;
-}
-
-section.services article.print button {
-    align-self: flex-start;
 }
 
 section.vision {
@@ -286,11 +270,49 @@ section.vision {
 
 }
 
-section.vision button {
-    border: 2px solid #c78c06;
-}
-
 section.team {
     /* apply grid and flex to allow for each article and image to be placed in the correct location */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: 35px;
+}
+
+section.team h2 {
+   grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 1; 
+}
+
+section.team article.john {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 2;
+    background-color: #ffe6ac;
+    display: flex;
+    flex-direction: column;
+}
+
+section.team article img {
+    /* align-self: center; */
+    width:100%;
+}
+
+section.team article.bob {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 3;
+    background-color: #ffe6ac;
+    display: flex;
+    flex-direction: column;
+}
+
+hr {
+    background-color: #c78c06;
+    height: 2px;
+    margin: 10px;
 }
 
