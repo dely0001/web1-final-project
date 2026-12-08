@@ -103,6 +103,7 @@ button {
         independant sections 
 *************************** */
 
+/* COME BACK FOR THE MAGNIFIYING GLASS ICON AND THE ORANGE SECTION */
 nav {
     /* make the nav a column with the logo in the top left corner and seach spanning across the base. */
     display: flex;
@@ -315,4 +316,67 @@ hr {
     height: 2px;
     margin: 10px;
 }
+
+/* contact us section- content space filled out the whole page, message section needs height. button needs to change */
+
+/* COME BACK FOR THE SPACE BETWEEN LABEL AND INPUT */
+section.contact {
+    padding: 35px;
+    width: 100%;
+}
+
+section.contact form {
+    display: flex;
+    flex-direction: column;
+}
+
+section.contact #mess {
+    height: 100px;
+}
+
+section.content label {
+    margin: 10px;
+}
+
+section.contact button {
+    max-width: fit-content;
+    background-color: #222;
+    color: #c78c06;
+    padding: 5px;
+    font-size: 1.25rem;
+    border: none;
+    margin: 10px
+}
+
+section.contact table {
+    width: 100%;
+    height: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+section.contact table, td, th {
+    border: 1px solid;
+    padding: 20px;
+}
+
+section.contact th, section.content td {
+    vertical-align: top;
+}
+
+section.contact th {
+    background-color: #ffe6ac;
+}
+
+iframe {
+    width: 100%;
+}
+
+footer {
+    color: #c78c06;
+    background-color: #222;
+    padding: 10px;
+    padding-top: 50px;
+}
+
 
