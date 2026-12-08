@@ -55,6 +55,10 @@ table {
 /* headings all bolded while paragraphs remain the same */
 .wrapper {
     font-family: "Open Sans", sans-serif; 
+    max-width: 1200px;
+    width: 100%;       
+    margin: 0 auto;    
+    padding: 0 20px;
 }
 
 h1 {
@@ -189,7 +193,9 @@ section.about {
 
 section.about img {
     /* resizing image to allow for the proper formatting */
-    width: 95vw;
+    width: 100%;
+    margin: 10px;
+    align: center;
 }
 
 section.about div {
@@ -386,7 +392,7 @@ section.contact th {
 iframe {
     width: 100%;
 }
-
+/* FIX UNSPLASH LINK COLOURING */
 footer {
     color: #c78c06;
     background-color: #222;
@@ -398,10 +404,83 @@ footer {
 MEDIA QUERIES 
 ********************* */
 
-
 /* Nav made horozontal with logo to the left and search bar to the right. 
 search bar no longer full length */
+@media screen and (min-width:760px) {
+    body {
+        background-color: #222;
+    }
 
+    h1 {
+        font-size: 6rem;
+    }
+
+    nav {
+        flex-direction: row;
+        max-width: 1150px;
+    }
+
+    .logo {
+        background-color: #222;
+        margin-top: 10px;
+    }
+
+    nav ul {
+        background-color: #222;
+        color: #c78c06;
+        display: flex;
+        padding: 20px;
+    }
+
+    nav li {
+        padding: 20px 40px 20px 40px;
+    }
+
+    nav li:nth-child(1) {
+        background-color: #c78c06;
+        color: #222;
+    }
+
+
+    nav input {
+        padding: 10px;
+        margin-right: 50px;
+        height: fit-content;
+        margin-top: 30px;
+    }
+
+
+
+    section.banner {
+        /* add image as background */
+        background-color: #c78c06;
+        background-image: url('../images/main-banner.jpg');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        padding-top: 50px;
+        padding-bottom: 50px;
+        color: white;
+    }
+
+    section.banner div.block {
+        /* add black background with low opacity. and proper format on screen  */
+        background-color: #222222cc;
+        margin: 100px;
+        
+    }
+
+    section.banner h1, p {
+        margin-bottom: 10px;
+    }
+
+    section.banner button {
+        background-color: #c78c06;
+        color: #222;
+    }
+
+
+}
 /* section banner relatively the same to look at */
 
 /* about section - image to the left of the h2 and p*/
