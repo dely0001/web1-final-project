@@ -548,7 +548,7 @@ search bar no longer full length */
 image for bob is placed to the right of h3 h4 hr and p */
 
     section.team {
-        grid-template-columns: repeat(2, 2fr);
+        grid-template-columns: repeat(2, 3fr);
         padding-left: 100px;
         padding-right: 100px;
     }
@@ -601,7 +601,54 @@ image for bob is placed to the right of h3 h4 hr and p */
         width:100%;
     }
 
+    /* contact is places with message to the left of location and table spanned out underneath */
+
+    section.contact {
+        padding-left: 100px;
+        padding-right: 100px;
+        grid-template-columns: repeat(2, 3fr);
+    }
+
+    section.contact h2 {
+        grid-column-start: 1;
+        grid-column-end: 3;
+        grid-row-start: 1;
+        grid-row-end: 1;
+    }
+
+    section.contact form {
+        grid-column-start: 1;
+        grid-column-end: 2;
+        grid-row-start: 2;
+        grid-row-end: 2;
+    }
+
+    section.contact form {
+        padding-top: 0px;
+    }
+
+    section.contact section.maps {
+        grid-column-start: 2;
+        grid-column-end: 3;
+        grid-row-start: 2;
+        grid-row-end: 2;
+    }
+
+    section.contact table {
+        grid-column-start: 1;
+        grid-column-end: 3;
+        grid-row-start: 3;
+        grid-row-end: 3;
+        width: 200%;
+        height: 50%;
+        margin:10px;
+    }
+
+    footer {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+
+
 
 }
-
-/* contact is places with message to the left of location and table spanned out underneath */
