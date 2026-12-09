@@ -106,8 +106,58 @@ button {
     color: white;
     font-size: 1.25rem;
     border: none;
-    margin: 10px
+    margin: 10px;
+    display: flex;
     /* add triangle to the buttons as well */
+}
+
+/* triangle for button code gotten from w3schools shapes page -- https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_shapes_triangle-right  */
+.triangle-right {
+    display: block;
+	width: 0;
+	height: 0;
+    margin-left: 20px;
+	border-top: 10px solid transparent;
+	border-left: 20px solid #222;
+	border-bottom: 10px solid transparent;
+}
+
+.triangle-right-w {
+    display: block;
+	width: 0;
+	height: 0;
+    margin-left: 20px;
+	border-top: 10px solid transparent;
+	border-left: 20px solid white;
+	border-bottom: 10px solid transparent;
+}
+
+/* magnifying glass gotten from codepen -- https://codepen.io/internetross/pen/nzvNvY */
+
+.ico-mglass {
+    margin: 10px;
+    position:relative;
+    display:block;
+    background: #222;
+    border-radius: 30px;
+    height: 12px;
+    width: 12px;
+    border: 2px solid #c78c06;
+  
+    &:after {
+        content: "";
+        height: 4px;
+        width: 12px;
+        background: #c78c06;
+        position:absolute;
+        top:14px;
+        left:10px;
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+    }
+
 }
 
 
@@ -148,6 +198,8 @@ nav ul {
 nav li:nth-child(1) {
     background-color: #c78c06;
     padding: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
     color: #222;
 }
 
@@ -158,8 +210,11 @@ nav ul li {
 nav input {
     padding: 10px;
     font-size: 1rem;
-    margin-right: 50px;
-    flex-grow: 1;
+    width: 100%;
+}
+
+div.bar {
+    display: flex;
 }
 
 section.banner {
@@ -349,23 +404,28 @@ hr {
 
 /* COME BACK FOR THE SPACE BETWEEN LABEL AND INPUT */
 section.contact {
-    width: 100%;
     display: grid;
     background-color: white;
+    margin: 35px;
 }
 
 section.contact form {
     display: flex;
     flex-direction: column;
-    padding: 35px;
 }
 
 section.contact #mess {
     height: 100px;
 }
 
-section.content label {
-    padding-bottom: 10px;
+label {
+    margin-bottom: 10px;
+}
+
+section.contact h2 {
+    margin-bottom: 0px;
+    margin-top: 0px;
+    padding-left: 0px;
 }
 
 section.contact h3 {
@@ -384,7 +444,6 @@ section.contact button {
 
 section.contact table {
     width: 100%;
-    height: 100%;
     table-layout: fixed;
     border-collapse: collapse;
 }
@@ -402,6 +461,9 @@ section.contact th {
     background-color: #ffe6ac;
 }
 
+/* section.maps */
+    
+
 iframe {
     width: 100%;
 }
@@ -411,6 +473,11 @@ footer {
     background-color: #222;
     padding: 10px;
     padding-top: 50px;
+    width:100%;
+}
+
+footer a {
+    color: #c78c06;
 }
 
 /* *********************
@@ -421,12 +488,8 @@ MEDIA QUERIES
 search bar no longer full length */
 @media screen and (min-width:760px) {
     body {
-        background-color: #222;
+        background-color: white;
     }
-
-    /* .wrapper {
-        margin: 100px;
-    } */
 
     h1 {
         font-size: 6rem;
@@ -437,14 +500,15 @@ search bar no longer full length */
 
     nav {
         flex-direction: row;
-        max-width: 1150px;
         padding-left: 100px;
         padding-right: 100px;
+        flex-wrap: wrap;
     }
 
     .logo {
         background-color: #222;
-        margin-top: 10px;
+        margin-top: 20px;
+        align-items: start;
     }
 
     nav ul {
@@ -452,10 +516,13 @@ search bar no longer full length */
         color: #c78c06;
         display: flex;
         padding: 20px;
+        margin-top: 20px;
+        justify-content: center;
     }
 
     nav li {
-        padding: 20px 40px 20px 40px;
+        padding: 20px;
+        align-items: center;
     }
 
     nav li:nth-child(1) {
@@ -465,10 +532,15 @@ search bar no longer full length */
 
 
     nav input {
-        padding: 10px;
-        margin-right: 50px;
-        height: fit-content;
-        margin-top: 30px;
+        height: 30px;
+        padding: 0px;
+        width: auto;
+
+    }
+
+    div.bar {
+        display: flex;
+        align-items: center;
     }
 
     /* section banner relatively the same to look at */
@@ -548,57 +620,24 @@ search bar no longer full length */
 image for bob is placed to the right of h3 h4 hr and p */
 
     section.team {
-        grid-template-columns: repeat(2, 3fr);
         padding-left: 100px;
         padding-right: 100px;
-    }
-
-    section.team h2 {
-        grid-column-start: 1;
-        grid-column-end: 3;
-        grid-row-start: 1;
-        grid-row-end: 1; 
+        gap: 0;
     }
 
     section.team article.john {
+        grid-template-columns: 1fr 1fr;
         display: grid;
     }
-
-    section.team article.john img {
-        grid-column-start: 1;
-        grid-column-end: 2;
-        grid-row-start: 2;
-        grid-row-end: 2;
-    }
-
-    section.team article.john div{
-        grid-column-start: 2;
-        grid-column-end: 3;
-        grid-row-start: 2;
-        grid-row-end: 2;
-    }
-
 
     section.team article.bob {
+        grid-template-columns: 1fr 1fr;
         display: grid;
-    }
-
-    section.team article.bob img {
-        grid-column-start: 2;
-        grid-column-end: 3;
-        grid-row-start: 3;
-        grid-row-end: 3;
+        direction: rtl;
     }
 
     section.team article.bob div {
-        grid-column-start: 1;
-        grid-column-end: 2;
-        grid-row-start: 3;
-        grid-row-end: 3;
-    }
-
-    section.team article img {
-        width:100%;
+        direction: ltr;
     }
 
     /* contact is places with message to the left of location and table spanned out underneath */
@@ -625,6 +664,7 @@ image for bob is placed to the right of h3 h4 hr and p */
 
     section.contact form {
         padding-top: 0px;
+        padding-right: 10px;
     }
 
     section.contact section.maps {
@@ -652,7 +692,7 @@ image for bob is placed to the right of h3 h4 hr and p */
 
 /* final alterations
 - add mangnifying glass icon to search bar
-- add triangle arrow to buttons
-- make teams format more even and no space between information blocks (Desktop view)
-- contact form needs to have space between words and input 
-- unsplash link in footer needs to match style*/
+- * DONE *add triangle arrow to buttons
+- * DONE * make teams format more even and no space between information blocks (Desktop view)
+- * DONE * contact form needs to have space between words and input 
+- * DONE * unsplash link in footer needs to match style */
